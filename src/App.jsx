@@ -49,6 +49,16 @@ const skillGroups = [
 ]
 
 function App() {
+  const openEmail = (event) => {
+    const isMobile = /iPhone|iPad|Android/i.test(navigator.userAgent);
+    if (!isMobile) {
+      event.preventDefault();
+      window.open(
+        'https://mail.google.com/mail/?view=cm&fs=1&to=srujanlh07@gmail.com',
+        '_blank'
+      );
+    }
+  };
   useEffect(() => {
     const elements = document.querySelectorAll('.reveal')
 
