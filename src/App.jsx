@@ -97,7 +97,7 @@ const copyEmail = async () => {
           </p>
           <div className="hero-buttons">
             <a href="#projects" className="btn primary">View Projects</a>
-            <a href="https://github.com/Srujan163" target="_blank" rel="noreferrer" className="btn">
+            <a href="https://github.com/Srujan163" className="btn">
               GitHub
             </a>
           </div>
@@ -144,7 +144,7 @@ const copyEmail = async () => {
           ))}
         </div>
         {project.link ? (
-          <a className="project-link" href={project.link} target="_blank" rel="noreferrer">
+          <a className="project-link" href={project.link}>
             View on GitHub →
           </a>
         ) : (
@@ -197,7 +197,7 @@ const copyEmail = async () => {
     </span>
   </div>
 
-  <a className="contact-row" href="https://www.linkedin.com/in/srujan-lh-8aa932379" target="_blank" rel="noreferrer">
+  <a className="contact-row" href="https://www.linkedin.com/in/srujan-lh-8aa932379">
     <span className="contact-icon">💼</span>
     <span>
       <strong>LinkedIn</strong>
@@ -205,7 +205,7 @@ const copyEmail = async () => {
     </span>
   </a>
 
-  <a className="contact-row" href="https://github.com/Srujan163" target="_blank" rel="noreferrer">
+  <a className="contact-row" href="https://github.com/Srujan163">
     <span className="contact-icon">🐙</span>
     <span>
       <strong>GitHub</strong>
