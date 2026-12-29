@@ -392,3 +392,34 @@ button.btn.primary {
     transition: none;
   }
 }
+/* ===== Polish pass ===== */
+
+body {
+  background:
+    radial-gradient(circle at 15% 10%, rgba(56, 189, 248, 0.10), transparent 35%),
+    radial-gradient(circle at 85% 20%, rgba(167, 139, 250, 0.08), transparent 35%),
+    #0a0f1e;
+  background-attachment: fixed;
+  overflow-x: hidden;
+}
+
+.navbar {
+  z-index: 50;
+}
+
+section {
+  scroll-margin-top: 90px;
+}
+
+.hero-text,
+.section-text {
+  color: #cbd5e1;
+}
+
+.eyebrow {
+  color: #7dd3fc;
+}
+
+.cards {
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+}
