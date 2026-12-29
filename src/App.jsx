@@ -176,12 +176,7 @@ const copyEmail = async () => {
     The fastest way to reach me is email or LinkedIn.
   </p>
   <div className="contact-card">
-  <a
-  className="contact-row"
-  href="https://mail.google.com/mail/?view=cm&fs=1&to=srujanlh07@gmail.com"
-  target="_blank"
-  rel="noreferrer"
->
+  <a href="mailto:srujanlh07@gmail.com" className="contact-row">
   <span className="contact-icon">✉️</span>
   <span>
     <strong>Email</strong>

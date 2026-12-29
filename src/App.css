@@ -453,3 +453,8 @@ body {
 .hero-text {
   color: #e2e8f0;
 }
+a.contact-row,
+.btn {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
