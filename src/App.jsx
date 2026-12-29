@@ -219,6 +219,27 @@ const copyEmail = async () => {
   </a>
 </div>
 </section>
+<section className="connect reveal">
+  <div className="profile-wrap">
+    <img src="/profile.jpg" alt="Srujan L H" className="profile-pic" />
+  </div>
+  <h2>Let's Connect</h2>
+  <p className="section-text connect-text">
+    Open to internships, collaborations, and building cool things together.
+    My inbox is always open — say hello!
+  </p>
+  <div className="hero-buttons connect-buttons">
+    <a href="mailto:srujanlh07@gmail.com" className="btn primary" onClick={openEmail}>
+      Email Me
+    </a>
+    <a href="https://www.linkedin.com/in/srujan-lh-8aa932379" className="btn">
+      LinkedIn
+    </a>
+    <a href="https://github.com/Srujan163" className="btn">
+      GitHub
+    </a>
+  </div>
+</section>
       </main>
       <footer className="footer">
   <p>© 2026 Srujan L H · Built with React & Vite</p>

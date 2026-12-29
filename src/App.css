@@ -458,3 +458,47 @@ a.contact-row,
   touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
 }
+/* ===== Let's Connect ===== */
+
+.connect {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-wrap {
+  padding: 5px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #38bdf8, #a78bfa);
+  box-shadow: 0 0 45px rgba(56, 189, 248, 0.45);
+  margin-bottom: 28px;
+  transition: transform 0.3s ease;
+}
+
+.profile-wrap:hover {
+  transform: scale(1.04);
+}
+
+.profile-pic {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+  border: 4px solid #0a0f1e;
+}
+
+.connect h2::after {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.connect-text {
+  margin: 0 auto;
+}
+
+.connect-buttons {
+  justify-content: center;
+}
